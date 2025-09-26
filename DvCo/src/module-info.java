@@ -1,0 +1,8 @@
+module DvCo {
+	requires javafx.graphics;
+	requires java.sql;
+	requires javafx.controls;
+	requires javafx.base;
+	opens main;
+	opens model;
+}
